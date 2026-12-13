@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+preview/
+downloads/
+*.webm
+*.mp4
+.rec/

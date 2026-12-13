@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en" data-theme="midnight">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ilnaru Voice &amp; JobFit — an accessibility-first MCP agent</title>
+<meta name="description" content="Voice-first MCP agent for disability-inclusive hiring in Korea: search accessible jobs, evaluate JobFit, and get workplace accommodation guidance. Built by Geukrim AI for AGENT STACK 48.">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%235eead4'/%3E%3Cpath d='M9 21V11h4v10H9zm7 0V11h3.2c3 0 4.8 1.9 4.8 5s-1.8 5-4.8 5H16z' fill='%23050810'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="topbar" role="banner">
+  <div class="brand">
+    <span class="mark" aria-hidden="true">
+      <svg viewBox="0 0 40 40" width="34" height="34" focusable="false">
+        <rect x="1" y="1" width="38" height="38" rx="11" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M12 28V12h5v16h-5zm9 0V12h4.6c4.3 0 7 2.9 7 8s-2.7 8-7 8H21zm4.4-4.2c1.6 0 2.5-1.3 2.5-3.8s-.9-3.8-2.5-3.8h-.4v7.6h.4z" fill="currentColor"/>
+      </svg>
+    </span>
+    <p class="brand-text">
+      <span class="brand-name">Ilnaru <em>Voice &amp; JobFit</em></span>
+      <span class="brand-sub">Accessibility-first MCP agent for disability-inclusive hiring · <span class="ko" lang="ko">일나루</span> × Geukrim AI</span>
+    </p>
+  </div>
+  <div class="topbar-tools" role="group" aria-label="Display and voice settings">
+    <button class="toggle" id="btn-contrast" type="button" aria-pressed="false" title="Switch to a AAA high-contrast theme (Alt+H)">
+      <span class="ico" aria-hidden="true">◐</span> High contrast
+    </button>
+    <button class="toggle" id="btn-font" type="button" aria-pressed="false" title="Increase text size (Alt+F)">
+      <span class="ico" aria-hidden="true">A⁺</span> Large text
+    </button>
+    <button class="toggle" id="btn-voice" type="button" aria-pressed="true" title="Read assistant replies aloud (Alt+V)">
+      <span class="ico" aria-hidden="true">◉</span> Voice output
+    </button>
+    <a class="ghost-link" href="assets/demo.mp4" target="_blank" rel="noopener">Watch demo ↗</a>
+    <a class="ghost-link" href="https://github.com/wizyune/geukrim-agent-stack-48" target="_blank" rel="noopener">Repository ↗</a>
+  </div>
+</header>
+
+<p class="status-strip" id="status-strip" role="status">
+  <span class="dot" aria-hidden="true"></span>
+  <span id="status-text">Starting MCP session…</span>
+</p>
+
+<main id="main" class="layout">
+  <section class="agent" aria-labelledby="agent-h">
+    <h1 id="agent-h" class="sr-only">Ask the JobFit agent</h1>
+
+    <form class="ask" id="ask-form" role="search" autocomplete="off">
+      <label class="ask-label" for="query">Ask in Korean or English — the agent picks the MCP tools</label>
+      <div class="ask-row">
+        <input id="query" name="query" type="search" class="ask-input"
+               placeholder="예: 시각장애인인데 재택 사무 일자리 찾아줘"
+               aria-describedby="ask-help" autocomplete="off" spellcheck="false">
+        <button id="btn-mic" class="icon-btn" type="button" aria-pressed="false" title="Speak your request (Alt+M)">
+          <span aria-hidden="true">🎙</span><span class="sr-only">Speak your request</span>
+        </button>
+        <button id="btn-send" class="primary" type="submit">Ask</button>
+      </div>
+      <p id="ask-help" class="ask-help">Voice, keyboard and screen-reader first. Nothing leaves this device: the MCP server runs in the page.</p>
+
+      <div class="chips" role="group" aria-label="Example requests">
+        <button type="button" class="chip" data-command="Find remote jobs for a blind job seeker">Remote · blind</button>
+        <button type="button" class="chip" data-command="시각장애 재택 사무 공고 찾아줘">재택 · 사무</button>
+        <button type="button" class="chip" data-command="Evaluate JobFit for the first result">Evaluate JobFit</button>
+        <button type="button" class="chip" data-command="Accommodation guide for data labelling">Accommodations</button>
+        <button type="button" class="chip" data-command="Read the voice briefing">Voice briefing</button>
+      </div>
+    </form>
+
+    <div class="persona-bar">
+      <label for="persona">Job seeker profile</label>
+      <select id="persona">
+        <option value="blind">Blind, screen-reader user · no commute</option>
+        <option value="wheelchair">Wheelchair user, upper-limb use · no commute</option>
+        <option value="deaf">Deaf, captioning and text relay · local commute</option>
+        <option value="mild">Low vision, magnifier · short commute</option>
+      </select>
+      <span class="persona-note" id="persona-note"></span>
+    </div>
+
+    <div id="transcript" class="transcript" role="log" aria-live="polite" aria-relevant="additions text" aria-label="Conversation with the agent"></div>
+
+    <div id="empty-state" class="empty">
+      <article class="empty-card">
+        <span class="empty-num" aria-hidden="true">01</span>
+        <h2>Voice-first intake</h2>
+        <p>One sentence in Korean or English is enough. Replies are written to be spoken — short sentences, no “D-3”, deadlines read as days left — and every panel is reachable by keyboard alone.</p>
+      </article>
+      <article class="empty-card">
+        <span class="empty-num" aria-hidden="true">02</span>
+        <h2>Explainable JobFit</h2>
+        <p>Six weighted dimensions, hard blockers and the accommodation each gap needs. A screen reader earns no credit on image-labelling work — the model knows the difference.</p>
+      </article>
+      <article class="empty-card">
+        <span class="empty-num" aria-hidden="true">03</span>
+        <h2>Real MCP, no cloud</h2>
+        <p>Five MCP tools over JSON-RPC 2.0, executed inside this page from the same manifest as the Python stdio server. Disability data never leaves the device.</p>
+      </article>
+      <p class="empty-hint"><strong>Try</strong> <span class="ko" lang="ko">“시각장애인인데 재택 사무 일자리 찾아줘”</span> or press <kbd>Alt</kbd>+<kbd>1</kbd> to focus the input, <kbd>Alt</kbd>+<kbd>H</kbd> for high contrast, <kbd>Alt</kbd>+<kbd>R</kbd> to hear the last reply again.</p>
+    </div>
+
+    <div class="panels" id="panels">
+    <section id="results-panel" class="panel" aria-labelledby="results-h" hidden>
+      <header class="panel-head">
+        <h2 id="results-h">Matching postings</h2>
+        <p class="panel-meta" id="results-meta"></p>
+      </header>
+      <ul id="job-list" class="job-list"></ul>
+    </section>
+
+    <section id="fit-panel" class="panel" aria-labelledby="fit-h" hidden>
+      <header class="panel-head">
+        <h2 id="fit-h">JobFit evaluation</h2>
+        <button class="link-btn" type="button" id="fit-speak">Read aloud</button>
+      </header>
+      <div id="fit-body"></div>
+    </section>
+    </div>
+
+    <section id="briefing-panel" class="panel" aria-labelledby="briefing-h" hidden>
+      <header class="panel-head">
+        <h2 id="briefing-h">Voice briefing</h2>
+        <span class="panel-meta" id="briefing-meta"></span>
+      </header>
+      <div id="briefing-body"></div>
+    </section>
+  </section>
+
+  <aside class="trace" aria-labelledby="trace-h">
+    <div class="trace-head">
+      <h2 id="trace-h">MCP tool trace</h2>
+      <span class="badge" id="trace-count">0 calls</span>
+    </div>
+    <p class="trace-hint">Every agent step below is a real JSON-RPC 2.0 exchange (MCP 2025-06-18) with the server in this page. Open an entry to inspect the payload.</p>
+    <ol id="trace-log" class="trace-log" tabindex="0" aria-live="off" aria-label="MCP JSON-RPC message log"></ol>
+    <div class="trace-foot">
+      <svg viewBox="0 0 420 120" class="arch" role="img" aria-label="Architecture: voice input goes to the agent, which calls five MCP tools through JSON-RPC; results come from the ilnaru catalog and JobFit model.">
+        <g fill="none" stroke="currentColor" stroke-width="1.2" opacity=".55">
+          <rect x="6" y="40" width="94" height="40" rx="8"/>
+          <rect x="140" y="40" width="94" height="40" rx="8"/>
+          <rect x="274" y="14" width="138" height="30" rx="8"/>
+          <rect x="274" y="52" width="138" height="30" rx="8"/>
+          <rect x="274" y="90" width="138" height="24" rx="8"/>
+          <path d="M100 60h36M234 60h38"/>
+        </g>
+        <g class="arch-label" text-anchor="middle" font-size="9.5">
+          <text x="53" y="64">STT / text</text>
+          <text x="187" y="64">Agent</text>
+          <text x="343" y="33">search · fit · guide</text>
+          <text x="343" y="71">briefing · detail</text>
+          <text x="343" y="105">ilnaru catalog + JobFit</text>
+        </g>
+      </svg>
+      <p class="trace-foot-note">Python reference server: <code>python3 -m mcp_server</code> · stdio JSON-RPC · no third-party dependencies.</p>
+    </div>
+  </aside>
+</main>
+
+<footer class="foot">
+  <p><strong>Decision support, not a hiring decision.</strong> Postings are a snapshot captured 13 Dec 2026 from <a href="https://ilnaru.com/jobs/remote/" target="_blank" rel="noopener">ilnaru.com</a> (KEAD job board). Demand ratings are Geukrim AI enrichment; always confirm terms in the original posting.</p>
+  <p class="credit">AGENT STACK 48 · Geukrim AI · <a href="https://github.com/wizyune/geukrim-agent-stack-48" target="_blank" rel="noopener">source</a> · Made by Pickle (피클)</p>
+</footer>
+
+<div id="caption" class="demo-caption" hidden aria-hidden="true"></div>
+
+<noscript><p class="noscript">This demo needs JavaScript to run the in-page MCP server. The same tools are available as a Python stdio server: <code>python3 -m mcp_server</code>.</p></noscript>
+
+<script src="mcp-runtime.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

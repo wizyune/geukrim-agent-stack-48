@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ilnaru Voice &amp; JobFit — architecture</title>
+<style>
+  @font-face {
+    font-family: "Ilnaru Sans";
+    src: url("../assets/ilnaru-sans.woff") format("woff");
+    font-weight: 100 900;
+    font-style: normal;
+    font-display: swap;
+  }
+  :root{
+    --bg:#05070e; --line:rgba(148,163,184,.22); --text:#e9eefa; --muted:#9dabc2; --dim:#74829a;
+    --accent:#5eead4; --accent-2:#a78bfa;
+    --font:"Ilnaru Sans", "Noto Sans CJK KR", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans KR", "Malgun Gothic", sans-serif;
+    --mono:ui-monospace, "SFMono-Regular", Menlo, "Noto Sans Mono CJK KR", "Noto Sans CJK KR", monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0; font-family:var(--font); color:var(--text);
+    background:
+      radial-gradient(1100px 520px at 12% -12%, rgba(94,234,212,.14), transparent 62%),
+      radial-gradient(900px 520px at 98% 10%, rgba(167,139,250,.12), transparent 60%),
+      var(--bg);
+    display:grid; place-items:center; overflow:hidden;
+  }
+  .frame{width:min(1180px, 90vw)}
+  .label{font-family:var(--mono); font-size:12.5px; letter-spacing:2.4px; color:var(--accent); text-transform:uppercase}
+  h1{font-size:clamp(30px,3.4vw,44px); margin:12px 0 6px; letter-spacing:-.8px}
+  .sub{color:var(--muted); font-size:16px; margin:0 0 26px}
+  .flow{display:grid; grid-template-columns:1fr 1fr 1.15fr; gap:14px; align-items:stretch}
+  .box{border:1px solid var(--line); border-radius:14px; padding:16px 16px 14px; background:rgba(12,19,34,.75)}
+  .box h2{font-size:14px; margin:0 0 8px; color:var(--text); font-weight:650}
+  .box p{font-size:12.5px; color:var(--muted); margin:0; line-height:1.55}
+  .box .tag{font-family:var(--mono); font-size:10.5px; color:var(--accent); letter-spacing:.6px; text-transform:uppercase; display:block; margin-bottom:6px}
+  .list{list-style:none; margin:8px 0 0; padding:0; font-family:var(--mono); font-size:11.5px; color:var(--text)}
+  .list li{padding:3px 0; border-top:1px solid rgba(148,163,184,.12)}
+  .list li:first-child{border-top:0}
+  .list li span{color:var(--dim)}
+  .arrow{display:grid; place-items:center; color:var(--dim); font-family:var(--mono); font-size:11px}
+  .below{display:grid; grid-template-columns:1.15fr 1fr; gap:14px; margin-top:14px}
+  .stat{display:flex; gap:26px; align-items:center; border:1px solid var(--line); border-radius:14px; padding:14px 18px; background:rgba(12,19,34,.6)}
+  .stat b{display:block; font-family:var(--mono); font-size:22px; color:var(--accent)}
+  .stat span{font-size:11.5px; color:var(--dim)}
+  .links{border:1px solid var(--line); border-radius:14px; padding:14px 18px; background:rgba(12,19,34,.6); font-size:13px; color:var(--muted); line-height:1.7; display:flex; flex-direction:column; justify-content:center; gap:3px}
+  .links div{display:flex; gap:10px; align-items:baseline}
+  .links b{min-width:78px; display:inline-block}
+  .links b{color:var(--text); font-weight:600}
+  .foot{display:flex; justify-content:space-between; margin-top:22px; font-size:12.5px; color:var(--dim); font-family:var(--mono)}
+</style>
+</head>
+<body>
+  <main class="frame">
+    <p class="label">How it works · one folder, no dependencies</p>
+    <h1>Agent → MCP tools → an honest fit score</h1>
+    <p class="sub">The same five tools run as a Python stdio server and inside the static demo — verified byte-for-byte by the test suite.</p>
+
+    <div class="flow">
+      <section class="box">
+        <span class="tag">Interaction</span>
+        <h2>Voice or keyboard</h2>
+        <p>One Korean or English sentence. STT and TTS through the Web Speech API, typed fallback, screen-reader-safe replies with no bare “D-3”.</p>
+      </section>
+      <section class="box">
+        <span class="tag">Agent</span>
+        <h2>Intent router</h2>
+        <p>Picks a tool, fills typed arguments, reads the structured result. Deterministic today; the tool layer is ready for an LLM planner.</p>
+      </section>
+      <section class="box">
+        <span class="tag">MCP · JSON-RPC 2.0 · 2025-06-18</span>
+        <h2>Five tools</h2>
+        <ul class="list">
+          <li>search_accessible_jobs <span>· rank</span></li>
+          <li>evaluate_job_fit <span>· score</span></li>
+          <li>get_accommodation_guide <span>· adjust</span></li>
+          <li>format_voice_briefing <span>· speak</span></li>
+          <li>get_job_detail <span>· inspect</span></li>
+        </ul>
+      </section>
+    </div>
+
+    <div class="below">
+      <div class="stat">
+        <div><b>66</b><span>tests green</span></div>
+        <div><b>15</b><span>Python↔browser parity cases</span></div>
+        <div><b>22</b><span>KEAD postings</span></div>
+        <div><b>0</b><span>third-party deps</span></div>
+      </div>
+      <div class="links">
+        <div><b>Live demo</b> wizyune.github.io/geukrim-agent-stack-48</div>
+        <div><b>Source</b> github.com/wizyune/geukrim-agent-stack-48</div>
+        <div><b>Run</b> python3 -m mcp_server</div>
+      </div>
+    </div>
+
+    <p class="foot"><span>Geukrim AI · Ilnaru Voice &amp; JobFit · AGENT STACK 48</span><span>Made by Pickle (피클)</span></p>
+  </main>
+</body>
+</html>

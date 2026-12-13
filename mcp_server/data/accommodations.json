@@ -1,0 +1,474 @@
+{
+  "model_version": "jobfit-v1",
+  "axes": [
+    "physical",
+    "mobility",
+    "vision",
+    "hearing",
+    "speech",
+    "cognitive"
+  ],
+  "severity_adjust": {
+    "mild": 1,
+    "moderate": 0,
+    "severe": -1
+  },
+  "limit_axes": {
+    "visual": [
+      "vision"
+    ],
+    "physical": [
+      "physical",
+      "mobility"
+    ],
+    "hearing": [
+      "hearing"
+    ],
+    "speech": [
+      "speech"
+    ],
+    "cognitive": [
+      "cognitive"
+    ],
+    "chronic": [
+      "physical"
+    ]
+  },
+  "baseline_capacity": {
+    "visual": {
+      "physical": 4,
+      "mobility": 3,
+      "vision": 2,
+      "hearing": 5,
+      "speech": 5,
+      "cognitive": 5
+    },
+    "physical": {
+      "physical": 2,
+      "mobility": 1,
+      "vision": 5,
+      "hearing": 5,
+      "speech": 5,
+      "cognitive": 5
+    },
+    "hearing": {
+      "physical": 5,
+      "mobility": 5,
+      "vision": 5,
+      "hearing": 2,
+      "speech": 4,
+      "cognitive": 5
+    },
+    "speech": {
+      "physical": 5,
+      "mobility": 5,
+      "vision": 5,
+      "hearing": 5,
+      "speech": 1,
+      "cognitive": 5
+    },
+    "cognitive": {
+      "physical": 5,
+      "mobility": 4,
+      "vision": 5,
+      "hearing": 5,
+      "speech": 4,
+      "cognitive": 3
+    },
+    "chronic": {
+      "physical": 3,
+      "mobility": 3,
+      "vision": 5,
+      "hearing": 5,
+      "speech": 5,
+      "cognitive": 4
+    }
+  },
+  "mitigations": {
+    "screen_reader": {
+      "vision": 2
+    },
+    "screen_magnifier": {
+      "vision": 1
+    },
+    "braille_display": {
+      "vision": 2
+    },
+    "ocr_scanner": {
+      "vision": 1
+    },
+    "voice_input": {
+      "physical": 1,
+      "mobility": 1
+    },
+    "head_pointer": {
+      "physical": 1,
+      "mobility": 1
+    },
+    "ergonomic_input": {
+      "physical": 1
+    },
+    "captioning": {
+      "hearing": 3
+    },
+    "text_relay": {
+      "hearing": 2,
+      "speech": 2
+    },
+    "aac_device": {
+      "speech": 2
+    },
+    "task_checklists": {
+      "cognitive": 1
+    },
+    "flexible_schedule": {
+      "physical": 1
+    }
+  },
+  "vision_task_effectiveness": {
+    "screen_reader": {
+      "text": 100,
+      "mixed": 50,
+      "image": 0
+    },
+    "screen_magnifier": {
+      "text": 100,
+      "mixed": 100,
+      "image": 50
+    },
+    "braille_display": {
+      "text": 100,
+      "mixed": 50,
+      "image": 0
+    },
+    "ocr_scanner": {
+      "text": 100,
+      "mixed": 50,
+      "image": 0
+    }
+  },
+  "mitigation_labels": {
+    "screen_reader": "screen reader (Sense Reader / NVDA)",
+    "screen_magnifier": "screen magnifier",
+    "braille_display": "braille display",
+    "ocr_scanner": "OCR scanner + document reader",
+    "voice_input": "speech-to-text input",
+    "head_pointer": "head / eye pointer",
+    "ergonomic_input": "ergonomic input devices",
+    "captioning": "real-time captioning",
+    "text_relay": "text relay / chat instead of voice calls",
+    "aac_device": "AAC / text-to-speech output",
+    "task_checklists": "structured task checklists + extra time",
+    "flexible_schedule": "flexible hours and rest breaks"
+  },
+  "dimension_weights": {
+    "skill": 16,
+    "sensory": 24,
+    "physical": 22,
+    "cognitive": 8,
+    "work_mode": 18,
+    "accommodation": 12
+  },
+  "funding": [
+    {
+      "name_ko": "한국장애인고용공단 보조공학기기 지원",
+      "name_en": "KEAD assistive-technology support",
+      "support": "Support for assistive devices such as screen readers, braille displays and adapted input devices",
+      "note": "Applied for through the local KEAD branch; per-person ceiling around KRW 15M with 90% support and budget-limited intake. Confirm the current ceiling with the branch."
+    },
+    {
+      "name_ko": "정보통신보조기기 보급사업",
+      "name_en": "ICT assistive-device distribution programme (NIA)",
+      "support": "Devices for visual, hearing, speech and physical impairments at a reduced price (around 80% of device cost)",
+      "note": "Annual intake, typically announced in spring. Confirm the year's schedule on the programme notice."
+    },
+    {
+      "name_ko": "장애인 고용장려금",
+      "name_en": "Disability employment subsidy (employer side)",
+      "support": "Wage subsidy paid to the employer for hiring and retaining workers with disabilities",
+      "note": "Paid to the employer, not the worker. Useful in an accommodation conversation: ask whether the employer has applied."
+    },
+    {
+      "name_ko": "근로지원인 · 직무지도원 지원",
+      "name_en": "Work assistant and job coach support",
+      "support": "Human support for personal-care tasks at work and for on-the-job training during the first months",
+      "note": "Requested through KEAD together with the hiring process; availability depends on disability severity and budget."
+    }
+  ],
+  "disabilities": {
+    "visual": {
+      "label_ko": "시각장애",
+      "label_en": "Visual impairment",
+      "assistive_technology": [
+        {
+          "name_ko": "화면읽기 프로그램(센스리더·NVDA)",
+          "name_en": "Screen reader (Sense Reader / NVDA)",
+          "why": "Turns screens and documents into speech; makes text-heavy office and research work possible.",
+          "priority": "essential",
+          "funding": "KEAD assistive-technology support"
+        },
+        {
+          "name_ko": "점자정보단말기",
+          "name_en": "Braille display",
+          "why": "For proofreading and precise editing where speech alone is not enough.",
+          "priority": "recommended",
+          "funding": "ICT assistive-device programme"
+        },
+        {
+          "name_ko": "화면확대·고대비 설정",
+          "name_en": "Screen magnifier and high-contrast settings",
+          "why": "For low vision; pairs with a large monitor and adjustable lighting.",
+          "priority": "essential",
+          "funding": "KEAD assistive-technology support"
+        },
+        {
+          "name_ko": "문서 OCR·전자문서화",
+          "name_en": "OCR and accessible document workflow",
+          "why": "Scanned PDFs and image-only job materials are otherwise unreadable.",
+          "priority": "recommended",
+          "funding": "Employer-provided"
+        }
+      ],
+      "workplace_practices": [
+        "Send agendas, forms and screenshots as accessible documents (real text, headings, alt text) instead of images.",
+        "Replace whiteboard-only briefings with a written summary or a shared document.",
+        "Allow headphones and speech output in the workspace, or full remote work.",
+        "Describe charts and image-based results in words, not only visually."
+      ],
+      "onboarding_checklist": [
+        "Ask for the software the team uses and test it with your screen reader before day one.",
+        "Request the assistive-device application through the KEAD branch as soon as the offer is confirmed.",
+        "Agree on a written channel for instructions and feedback."
+      ],
+      "sources": [
+        "https://www.kead.or.kr",
+        "https://www.ilnaru.com"
+      ]
+    },
+    "physical": {
+      "label_ko": "지체장애",
+      "label_en": "Physical / mobility impairment",
+      "assistive_technology": [
+        {
+          "name_ko": "음성인식 입력",
+          "name_en": "Speech-to-text input",
+          "why": "Reduces typing load for upper-limb impairment.",
+          "priority": "essential",
+          "funding": "KEAD assistive-technology support"
+        },
+        {
+          "name_ko": "높이조절 책상·팔받침",
+          "name_en": "Height-adjustable desk and forearm support",
+          "why": "Keeps the workstation usable for long sessions, including from a wheelchair.",
+          "priority": "essential",
+          "funding": "Employer-provided (workplace adjustment)"
+        },
+        {
+          "name_ko": "특수 키보드·마우스·헤드포인터",
+          "name_en": "Adapted keyboard, mouse or head pointer",
+          "why": "Replaces fine hand control where needed.",
+          "priority": "recommended",
+          "funding": "KEAD assistive-technology support"
+        },
+        {
+          "name_ko": "원격근무 장비",
+          "name_en": "Remote-work kit (laptop, headset, VPN)",
+          "why": "Removes the commute, which is often the real barrier to employment.",
+          "priority": "essential",
+          "funding": "Employer-provided"
+        }
+      ],
+      "workplace_practices": [
+        "Confirm step-free access, an accessible toilet and an allocated desk before the start date.",
+        "Keep heavy lifting and long standing out of the role, or share it with the team.",
+        "Allow rest breaks and a flexible start time for medical appointments.",
+        "Put personal-care support (work assistant) in place early if needed."
+      ],
+      "onboarding_checklist": [
+        "Ask for a workplace visit or a remote trial week before signing.",
+        "Request the written accommodation list from HR and keep it with the contract.",
+        "Ask the KEAD branch about work-assistant support and the employment subsidy for the employer."
+      ],
+      "sources": [
+        "https://www.kead.or.kr"
+      ]
+    },
+    "hearing": {
+      "label_ko": "청각장애",
+      "label_en": "Hearing impairment",
+      "assistive_technology": [
+        {
+          "name_ko": "실시간 자막",
+          "name_en": "Real-time captioning",
+          "why": "Makes meetings and training accessible without an interpreter.",
+          "priority": "essential",
+          "funding": "ICT assistive-device programme"
+        },
+        {
+          "name_ko": "문자통역(손말이음센터)",
+          "name_en": "Text relay service (107 Sonmal-eum center)",
+          "why": "Covers phone calls that would otherwise be impossible.",
+          "priority": "essential",
+          "funding": "Public service, free"
+        },
+        {
+          "name_ko": "진동·시각 알림",
+          "name_en": "Visual and vibrating alerts",
+          "why": "For fire alarms, doorbells and system notifications at the workplace.",
+          "priority": "recommended",
+          "funding": "Employer-provided"
+        },
+        {
+          "name_ko": "채팅 우선 협업 도구",
+          "name_en": "Chat-first collaboration tools",
+          "why": "Turns voice meetings into readable text with a searchable record.",
+          "priority": "essential",
+          "funding": "Employer-provided"
+        }
+      ],
+      "workplace_practices": [
+        "Ask for the meeting agenda in writing and a chat summary afterwards.",
+        "Move voice-call duties to chat or text relay; do not treat phone work as mandatory unless it is in the posting.",
+        "Agree on a hand-raise / chat-based way to interrupt in meetings.",
+        "Provide an interpreter or captioner for interviews and the first training sessions."
+      ],
+      "onboarding_checklist": [
+        "Tell the employer which channel you need for meetings and calls, in writing.",
+        "Install and test captioning before the first team meeting.",
+        "Confirm whether the role requires voice calls and, if so, whether text relay is accepted."
+      ],
+      "sources": [
+        "https://www.kead.or.kr",
+        "https://www.nia.or.kr"
+      ]
+    },
+    "speech": {
+      "label_ko": "언어장애",
+      "label_en": "Speech impairment",
+      "assistive_technology": [
+        {
+          "name_ko": "문자 의사소통 보조기기(AAC)",
+          "name_en": "AAC / text-to-speech device",
+          "why": "Gives a reliable voice for meetings and customer contact.",
+          "priority": "essential",
+          "funding": "ICT assistive-device programme"
+        },
+        {
+          "name_ko": "채팅·메일 우선 업무",
+          "name_en": "Chat and email-first workflow",
+          "why": "Removes speech from the critical path of the job.",
+          "priority": "essential",
+          "funding": "Employer-provided"
+        },
+        {
+          "name_ko": "문자통역",
+          "name_en": "Text relay for calls",
+          "why": "Handles the occasional phone call through an operator.",
+          "priority": "recommended",
+          "funding": "Public service, free"
+        }
+      ],
+      "workplace_practices": [
+        "Replace voice calls with chat or email wherever the task allows.",
+        "Give colleagues a short written note on the best way to communicate.",
+        "Allow extra time in meetings for typed contributions."
+      ],
+      "onboarding_checklist": [
+        "Confirm the share of voice work in the role before applying.",
+        "Prepare a one-page communication guide for the team.",
+        "Test the AAC device with the team's meeting software."
+      ],
+      "sources": [
+        "https://www.nia.or.kr"
+      ]
+    },
+    "cognitive": {
+      "label_ko": "인지·정신장애",
+      "label_en": "Cognitive / mental-health condition",
+      "assistive_technology": [
+        {
+          "name_ko": "업무 체크리스트·템플릿",
+          "name_en": "Task checklists and templates",
+          "why": "Turns open-ended work into a predictable sequence.",
+          "priority": "essential",
+          "funding": "Employer-provided"
+        },
+        {
+          "name_ko": "일정·알림 도구",
+          "name_en": "Calendar and reminder tools",
+          "why": "Reduces the load of remembering deadlines.",
+          "priority": "recommended",
+          "funding": "Employer-provided"
+        },
+        {
+          "name_ko": "소음 차단 헤드폰",
+          "name_en": "Noise-cancelling headphones",
+          "why": "Protects concentration in open offices.",
+          "priority": "recommended",
+          "funding": "Employer-provided"
+        }
+      ],
+      "workplace_practices": [
+        "Agree on written instructions and a weekly check-in instead of ad-hoc verbal requests.",
+        "Allow flexible hours for appointments and medication routines.",
+        "Keep the workload predictable; avoid last-minute scope changes where possible."
+      ],
+      "onboarding_checklist": [
+        "Ask for the first two weeks' tasks in writing.",
+        "Agree who to contact when the workload becomes unmanageable.",
+        "Ask about the employee assistance programme, if any."
+      ],
+      "sources": [
+        "https://www.kead.or.kr"
+      ]
+    },
+    "chronic": {
+      "label_ko": "내부·지병 장애",
+      "label_en": "Chronic illness / internal disability",
+      "assistive_technology": [
+        {
+          "name_ko": "재택·유연근무",
+          "name_en": "Remote and flexible work",
+          "why": "The main accommodation for fatigue and treatment schedules.",
+          "priority": "essential",
+          "funding": "Employer-provided"
+        },
+        {
+          "name_ko": "높이조절 책상·의자",
+          "name_en": "Adjustable desk and chair",
+          "why": "Supports changing posture during long sessions.",
+          "priority": "recommended",
+          "funding": "KEAD assistive-technology support"
+        }
+      ],
+      "workplace_practices": [
+        "Agree on rest breaks and a place to lie down if needed.",
+        "Allow remote work on treatment days rather than counting them as absence.",
+        "Keep deadlines realistic and documented."
+      ],
+      "onboarding_checklist": [
+        "State the accommodation you need in the first meeting, in writing.",
+        "Ask about sick-leave and remote-work policy before accepting.",
+        "Register the disability with HR so the employment subsidy applies for the employer."
+      ],
+      "sources": [
+        "https://www.kead.or.kr"
+      ]
+    }
+  },
+  "role_notes": {
+    "customer_support": "Check the split between chat and voice calls — it decides whether hearing or speech support is needed.",
+    "data_labeling": "Image and video labelling is sight-heavy; ask whether audio-described or text-only labelling tasks are available.",
+    "research_survey": "Document-heavy work suits screen readers when materials arrive as real text rather than scanned images.",
+    "content_monitoring": "Watching video content puts sustained load on sight and hearing; ask for caption and audio-description tasks.",
+    "admin_office": "The most accommodation-friendly family: text-based, low physical load, usually remote-capable.",
+    "it_development": "Long screen sessions; request an ergonomic setup and assistive input devices before the first sprint.",
+    "arts_culture": "Ask whether production can be done at home and how work is delivered.",
+    "education": "Face-to-face delivery needs captioning, a microphone or a co-presenter, depending on the impairment.",
+    "facility_cleaning": "High physical and mobility load; a job coach and task rotation are the usual adjustments.",
+    "food_service": "Standing, carrying and fast pace; part-time shifts and a fixed station reduce the load.",
+    "hospital_support": "Moving through a hospital with carts; check lift access and shift patterns.",
+    "security_monitoring": "Continuous screen watching; this is the least suitable family for visual impairment.",
+    "content_management": "Reading and editing text; screen readers work well if the CMS is accessible."
+  }
+}

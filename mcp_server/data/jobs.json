@@ -1,0 +1,970 @@
+{
+  "dataset": {
+    "name": "ilnaru-accessible-jobs",
+    "version": "2026.12.13",
+    "captured_at": "2026-12-13T11:50:00+09:00",
+    "source": "ilnaru.com (https://ilnaru.com/jobs/, https://ilnaru.com/jobs/remote/) — aggregated from Korea Employment Agency for Persons with Disabilities (KEAD, 한국장애인고용공단) job board and real-time job data",
+    "count": 22,
+    "fields_note": "id/title/employer/region/work_mode/deadline/posted/wage/branch are captured from the public ilnaru.com listing pages. demands, tasks, tools, supports and accommodation_readiness are Geukrim AI's structured enrichment for the JobFit model (they are not published in the original posting). No personal data (applicant or employer contact) is stored. 'vision_task' records whether the sight-dependent part of the role is text, image or mixed work; the JobFit model uses it to decide how much a screen reader actually helps.",
+    "refresh": "python3 -m mcp_server.refresh --source ilnaru (adapter stub; see mcp_server/catalog.py)"
+  },
+  "jobs": [
+    {
+      "id": "kb-218156",
+      "title": "현대오토에버 데이터라벨러 직무 재택근무 장애인근로자 채용 - 수시 채용중",
+      "employer": "현대오토에버",
+      "employer_type": "대기업",
+      "region": "서울 강남구 · 재택 가능",
+      "work_mode": "remote",
+      "employment_type": "공고 원문 확인",
+      "wage": "공고 원문 확인",
+      "deadline": "2026-12-25",
+      "posted": "2026-12-09",
+      "role_family": "data_labeling",
+      "role_label": "데이터 라벨링",
+      "vision_task": "image",
+      "tasks": [
+        "자율주행·차량 이미지 데이터에 라벨을 붙이고 검수한다",
+        "라벨링 가이드에 맞춰 품질 기준을 유지한다",
+        "담당자가 지정한 물량과 기한에 맞춰 재택으로 근무한다"
+      ],
+      "demands": {
+        "physical": 1,
+        "mobility": 1,
+        "vision": 4,
+        "hearing": 1,
+        "speech": 1,
+        "cognitive": 3
+      },
+      "tools": [
+        "재택 PC",
+        "라벨링 툴",
+        "이메일·메신저"
+      ],
+      "supports": [
+        "physical",
+        "hearing",
+        "speech",
+        "chronic",
+        "cognitive"
+      ],
+      "accommodation_readiness": 5,
+      "accommodation_notes": "대기업 장애인 직접 채용 전형이며 재택 전일제로 운영되는 공고다. 근무지가 서울 강남구로 표기되지만 재택이 전제다.",
+      "branch": "한국장애인고용공단 서울동부지사",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-218156/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=218156",
+      "source_note": "ilnaru.com 상세 페이지에서 제목·회사·근무형태·마감·등록일을 2026-12-13에 확인함."
+    },
+    {
+      "id": "kb-218186",
+      "title": "쿠팡 주식회사 재택근무 전일제 12월 2차모집(~12.22)",
+      "employer": "쿠팡 주식회사",
+      "employer_type": "대기업",
+      "region": "재택(지역 무관)",
+      "work_mode": "remote",
+      "employment_type": "전일제",
+      "wage": "공고 원문 확인",
+      "deadline": "2026-12-22",
+      "posted": "2026-12-10",
+      "role_family": "customer_support",
+      "role_label": "고객상담(재택)",
+      "vision_task": "text",
+      "tasks": [
+        "채팅·메일로 고객 문의에 답한다",
+        "주문·배송 관련 요청을 시스템에 기록하고 처리한다",
+        "정해진 스크립트와 응대 기준에 따라 상담 품질을 유지한다"
+      ],
+      "demands": {
+        "physical": 1,
+        "mobility": 1,
+        "vision": 3,
+        "hearing": 3,
+        "speech": 3,
+        "cognitive": 2
+      },
+      "tools": [
+        "재택 PC",
+        "헤드셋",
+        "상담 시스템"
+      ],
+      "supports": [
+        "physical",
+        "visual",
+        "chronic",
+        "hearing"
+      ],
+      "accommodation_readiness": 4,
+      "accommodation_notes": "지역 무관 재택 전일제로 모집하는 대기업 장애인 전형이다. 채팅 기반 업무 비중과 음성 상담 비중은 원문에서 확인해야 한다.",
+      "branch": "한국장애인고용공단 경기동부지사",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-218186/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=218186",
+      "source_note": "ilnaru.com 상세 페이지에서 제목·회사·근무형태·마감·등록일을 2026-12-13에 확인함."
+    },
+    {
+      "id": "kb-217917",
+      "title": "(주)케이비손보씨엔에스 재택 콜센터 1명 모집(~12.31 18:00)",
+      "employer": "(주)케이비손보씨엔에스",
+      "employer_type": "일반 구인",
+      "region": "서울 관악구 · 재택 가능",
+      "work_mode": "remote",
+      "employment_type": "공고 원문 확인",
+      "wage": "공고 원문 확인",
+      "deadline": "2026-12-31",
+      "posted": "2026-11-30",
+      "role_family": "customer_support",
+      "role_label": "콜센터 상담",
+      "vision_task": "text",
+      "tasks": [
+        "전화로 보험 관련 문의를 받고 안내한다",
+        "상담 내용을 전산에 입력하고 후속 처리를 남긴다"
+      ],
+      "demands": {
+        "physical": 1,
+        "mobility": 1,
+        "vision": 3,
+        "hearing": 4,
+        "speech": 4,
+        "cognitive": 2
+      },
+      "tools": [
+        "재택 PC",
+        "헤드셋",
+        "상담 전산"
+      ],
+      "supports": [
+        "physical",
+        "chronic",
+        "visual"
+      ],
+      "accommodation_readiness": 3,
+      "accommodation_notes": "재택 콜센터로 음성 상담이 중심이다. 청각·발화 지원이 필요하면 채팅 상담 전환 협의가 필요하다.",
+      "branch": "한국장애인고용공단 서울남부지사",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-217917/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=217917",
+      "source_note": "ilnaru.com 상세 페이지에서 제목·회사·근무형태·마감·등록일을 2026-12-13에 확인함."
+    },
+    {
+      "id": "kb-218136",
+      "title": "NICE평가정보 자료 리서치(재택근무) 채용(~12.23.)",
+      "employer": "NICE평가정보",
+      "employer_type": "대기업",
+      "region": "재택(지역 무관)",
+      "work_mode": "remote",
+      "employment_type": "공고 원문 확인",
+      "wage": "공고 원문 확인",
+      "deadline": "2026-12-23",
+      "posted": "2026-12-09",
+      "role_family": "research_survey",
+      "role_label": "자료 조사·리서치",
+      "vision_task": "text",
+      "tasks": [
+        "공개 자료와 내부 DB에서 기업·신용 관련 정보를 찾아 정리한다",
+        "정해진 양식에 맞춰 조사 결과를 입력한다",
+        "누락·오류를 확인해 담당자에게 보고한다"
+      ],
+      "demands": {
+        "physical": 1,
+        "mobility": 1,
+        "vision": 3,
+        "hearing": 2,
+        "speech": 1,
+        "cognitive": 3
+      },
+      "tools": [
+        "재택 PC",
+        "스프레드시트",
+        "사내 DB"
+      ],
+      "supports": [
+        "physical",
+        "visual",
+        "hearing",
+        "speech",
+        "chronic",
+        "cognitive"
+      ],
+      "accommodation_readiness": 3,
+      "accommodation_notes": "자료 조사 중심의 재택 근무로 문서 기반 업무 비중이 높다.",
+      "branch": "한국장애인고용공단 서울남부지사",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-218136/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=218136",
+      "source_note": "ilnaru.com 상세 페이지에서 제목·회사·근무형태·마감·등록일을 2026-12-13에 확인함."
+    },
+    {
+      "id": "kb-218058",
+      "title": "채널에이 시청자 모니터요원(재택근무) 1명 모집(~12.20.)",
+      "employer": "채널에이",
+      "employer_type": "일반 구인",
+      "region": "재택(지역 무관)",
+      "work_mode": "remote",
+      "employment_type": "공고 원문 확인",
+      "wage": "공고 원문 확인",
+      "deadline": "2026-12-20",
+      "posted": "2026-12-04",
+      "role_family": "content_monitoring",
+      "role_label": "방송 모니터링",
+      "vision_task": "image",
+      "tasks": [
+        "방송·영상 콘텐츠를 시청하고 모니터링 결과를 기록한다",
+        "오류·민원 소지를 정해진 양식으로 보고한다"
+      ],
+      "demands": {
+        "physical": 1,
+        "mobility": 1,
+        "vision": 4,
+        "hearing": 3,
+        "speech": 1,
+        "cognitive": 2
+      },
+      "tools": [
+        "재택 PC",
+        "모니터링 시트"
+      ],
+      "supports": [
+        "physical",
+        "hearing"
+      ],
+      "accommodation_readiness": 2,
+      "accommodation_notes": "영상 시청과 기록이 핵심 업무라 시각 부담이 높다. 화면 확대·음성 지원 협의가 필요할 수 있다.",
+      "branch": "한국장애인고용공단 서울지역본부",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-218058/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=218058",
+      "source_note": "ilnaru.com 상세 페이지에서 제목·회사·근무형태·마감·등록일을 2026-12-13에 확인함."
+    },
+    {
+      "id": "kb-218123",
+      "title": "한국행정연구원 청년인턴 4명 모집(재택 협의가능, ~12/22 18시까지)",
+      "employer": "한국행정연구원",
+      "employer_type": "공사·공기업",
+      "region": "서울 은평구 · 재택 가능",
+      "work_mode": "hybrid",
+      "employment_type": "청년인턴(계약)",
+      "wage": "공고 원문 확인",
+      "deadline": "2026-12-22",
+      "posted": "2026-12-08",
+      "role_family": "research_survey",
+      "role_label": "정책 연구 지원",
+      "vision_task": "text",
+      "tasks": [
+        "연구 자료를 수집하고 표·그래프로 정리한다",
+        "회의록과 보고서 초안을 작성한다",
+        "재택과 출근을 협의해 근무한다"
+      ],
+      "demands": {
+        "physical": 1,
+        "mobility": 2,
+        "vision": 3,
+        "hearing": 2,
+        "speech": 2,
+        "cognitive": 3
+      },
+      "tools": [
+        "PC",
+        "한글·워드",
+        "스프레드시트"
+      ],
+      "supports": [
+        "physical",
+        "visual",
+        "chronic",
+        "hearing"
+      ],
+      "accommodation_readiness": 4,
+      "accommodation_notes": "재택 협의가 가능한 공공기관 청년인턴이다. 전환배치나 시험 응시 절차는 원문 확인이 필요하다.",
+      "branch": "한국장애인고용공단 서울지역본부",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-218123/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=218123",
+      "source_note": "ilnaru.com 상세 페이지에서 제목·회사·근무형태·마감·등록일을 2026-12-13에 확인함."
+    },
+    {
+      "id": "kb-218048",
+      "title": "2026년 제1차 경기신용보증재단 청년인턴 채용 공고(재택근무 ~12.13.마감)",
+      "employer": "경기신용보증재단",
+      "employer_type": "공사·공기업",
+      "region": "경기 · 재택근무",
+      "work_mode": "remote",
+      "employment_type": "청년인턴(계약)",
+      "wage": "공고 원문 확인",
+      "deadline": "2026-12-13",
+      "posted": "2026-12-07",
+      "role_family": "admin_office",
+      "role_label": "사무·행정 지원",
+      "vision_task": "text",
+      "tasks": [
+        "신용보증 관련 서류를 정리하고 전산에 입력한다",
+        "전화·메일 문의를 담당자에게 전달한다"
+      ],
+      "demands": {
+        "physical": 1,
+        "mobility": 1,
+        "vision": 3,
+        "hearing": 3,
+        "speech": 2,
+        "cognitive": 3
+      },
+      "tools": [
+        "재택 PC",
+        "문서 작성 프로그램",
+        "전산"
+      ],
+      "supports": [
+        "physical",
+        "visual",
+        "chronic"
+      ],
+      "accommodation_readiness": 4,
+      "accommodation_notes": "공공기관 청년인턴으로 재택근무가 명시된 공고다. 오늘 마감이다.",
+      "branch": "한국장애인고용공단 경기지역본부",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-218048/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=218048",
+      "source_note": "ilnaru.com 재택근무 목록에서 제목·마감(12월 13일)·근무형태를 2026-12-13에 확인함."
+    },
+    {
+      "id": "kb-218117",
+      "title": "중앙보훈병원 체험형 청년인턴(장애예술인(화가)) 채용(12/17(목), 09:00 접수마감)",
+      "employer": "중앙보훈병원",
+      "employer_type": "공사·공기업",
+      "region": "재택(지역 무관)",
+      "work_mode": "remote",
+      "employment_type": "체험형 청년인턴",
+      "wage": "공고 원문 확인",
+      "deadline": "2026-12-17",
+      "posted": "2026-12-08",
+      "role_family": "arts_culture",
+      "role_label": "예술·전시 작업",
+      "vision_task": "mixed",
+      "tasks": [
+        "병원 공간에 전시할 작품을 제작·정리한다",
+        "작품 설명과 전시 자료를 문서로 만든다"
+      ],
+      "demands": {
+        "physical": 2,
+        "mobility": 2,
+        "vision": 4,
+        "hearing": 2,
+        "speech": 1,
+        "cognitive": 3
+      },
+      "tools": [
+        "작업 도구",
+        "PC",
+        "문서 작성 프로그램"
+      ],
+      "supports": [
+        "hearing",
+        "speech",
+        "physical",
+        "chronic"
+      ],
+      "accommodation_readiness": 4,
+      "accommodation_notes": "장애예술인을 대상으로 한 체험형 인턴으로 재택근무가 표기돼 있다. 작품 제작 방식은 협의 가능하다.",
+      "branch": "한국장애인고용공단 서울동부지사",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-218117/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=218117",
+      "source_note": "ilnaru.com 상세 페이지에서 제목·회사·근무형태·마감·등록일을 2026-12-13에 확인함."
+    },
+    {
+      "id": "kb-218066",
+      "title": "LBM 재택근무 3명 모집(채용시)",
+      "employer": "LBM",
+      "employer_type": "대기업",
+      "region": "재택(지역 무관)",
+      "work_mode": "remote",
+      "employment_type": "공고 원문 확인",
+      "wage": "공고 원문 확인",
+      "deadline": "2026-12-31",
+      "posted": "2026-12-04",
+      "role_family": "admin_office",
+      "role_label": "사무 보조",
+      "vision_task": "text",
+      "tasks": [
+        "문서 정리·입력·발송 등 사무 보조 업무를 한다",
+        "담당자가 정한 일정에 맞춰 재택으로 근무한다"
+      ],
+      "demands": {
+        "physical": 1,
+        "mobility": 1,
+        "vision": 3,
+        "hearing": 2,
+        "speech": 2,
+        "cognitive": 2
+      },
+      "tools": [
+        "재택 PC",
+        "문서 작성 프로그램"
+      ],
+      "supports": [
+        "physical",
+        "visual",
+        "hearing",
+        "speech",
+        "chronic",
+        "cognitive"
+      ],
+      "accommodation_readiness": 3,
+      "accommodation_notes": "재택 3명 모집으로 업무 강도가 비교적 낮은 사무 보조다.",
+      "branch": "한국장애인고용공단 서울지역본부",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-218066/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=218066",
+      "source_note": "ilnaru.com 상세 페이지에서 제목·회사·근무형태·마감·등록일을 2026-12-13에 확인함."
+    },
+    {
+      "id": "kb-217896",
+      "title": "비에스아이그룹 코리아 영어 온라인컨텐츠 관리자, 행정지원(재택) 채용(채용시 마감)",
+      "employer": "비에스아이그룹 코리아",
+      "employer_type": "대기업",
+      "region": "서울 · 재택",
+      "work_mode": "remote",
+      "employment_type": "공고 원문 확인",
+      "wage": "공고 원문 확인",
+      "deadline": "2027-01-30",
+      "posted": "2026-12-03",
+      "role_family": "content_management",
+      "role_label": "콘텐츠 관리·행정",
+      "vision_task": "text",
+      "tasks": [
+        "영어 온라인 콘텐츠를 등록·수정하고 품질을 점검한다",
+        "행정 서류와 일정을 정리한다"
+      ],
+      "demands": {
+        "physical": 1,
+        "mobility": 1,
+        "vision": 3,
+        "hearing": 2,
+        "speech": 1,
+        "cognitive": 3
+      },
+      "tools": [
+        "재택 PC",
+        "CMS",
+        "이메일"
+      ],
+      "supports": [
+        "physical",
+        "visual",
+        "hearing",
+        "speech",
+        "chronic"
+      ],
+      "accommodation_readiness": 3,
+      "accommodation_notes": "영어 콘텐츠 관리·행정 지원으로 읽기·쓰기 비중이 높다.",
+      "branch": "한국장애인고용공단 서울지역본부",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-217896/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=217896",
+      "source_note": "ilnaru.com 재택근무 목록에서 제목·마감·근무형태를 2026-12-13에 확인함."
+    },
+    {
+      "id": "kb-217683",
+      "title": "DL이앤씨 CCTV 안전관제 요원 채용 - 재택근무",
+      "employer": "DL이앤씨",
+      "employer_type": "대기업",
+      "region": "서울 · 재택",
+      "work_mode": "remote",
+      "employment_type": "공고 원문 확인",
+      "wage": "공고 원문 확인",
+      "deadline": "2026-12-31",
+      "posted": "2026-12-02",
+      "role_family": "security_monitoring",
+      "role_label": "CCTV 관제",
+      "vision_task": "image",
+      "tasks": [
+        "현장 CCTV 화면을 실시간으로 확인한다",
+        "이상 징후를 발견하면 규정에 따라 보고하고 기록한다"
+      ],
+      "demands": {
+        "physical": 1,
+        "mobility": 1,
+        "vision": 5,
+        "hearing": 3,
+        "speech": 3,
+        "cognitive": 3
+      },
+      "tools": [
+        "관제 모니터",
+        "재택 PC",
+        "무전·전화"
+      ],
+      "supports": [
+        "physical",
+        "chronic"
+      ],
+      "accommodation_readiness": 2,
+      "accommodation_notes": "화면 감시가 업무의 전부라 시각 요구가 가장 높은 유형이다.",
+      "branch": "한국장애인고용공단 서울남부지사",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-217683/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=217683",
+      "source_note": "ilnaru.com 재택근무 목록에서 제목·마감·근무형태를 2026-12-13에 확인함."
+    },
+    {
+      "id": "kb-218204",
+      "title": "쿠팡로지스틱스서비스 장애인 재택사원 채용",
+      "employer": "쿠팡로지스틱스서비스",
+      "employer_type": "대기업",
+      "region": "충북 · 재택",
+      "work_mode": "remote",
+      "employment_type": "공고 원문 확인",
+      "wage": "공고 원문 확인",
+      "deadline": "2027-02-28",
+      "posted": "2026-12-10",
+      "role_family": "admin_office",
+      "role_label": "사무·데이터 입력",
+      "vision_task": "text",
+      "tasks": [
+        "배송·물류 관련 데이터를 입력하고 확인한다",
+        "문서를 정리하고 담당 부서에 전달한다"
+      ],
+      "demands": {
+        "physical": 1,
+        "mobility": 1,
+        "vision": 3,
+        "hearing": 2,
+        "speech": 2,
+        "cognitive": 2
+      },
+      "tools": [
+        "재택 PC",
+        "업무 시스템"
+      ],
+      "supports": [
+        "physical",
+        "visual",
+        "chronic",
+        "hearing"
+      ],
+      "accommodation_readiness": 4,
+      "accommodation_notes": "대기업 물류 자회사의 장애인 재택 채용으로 마감이 길다.",
+      "branch": "한국장애인고용공단 충북지사",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-218204/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=218204",
+      "source_note": "ilnaru.com 재택근무 목록에서 제목·마감·근무형태를 2026-12-13에 확인함."
+    },
+    {
+      "id": "kb-218199",
+      "title": "주식회사 알에프코어 중증장애 재택 사무보조 1명 채용",
+      "employer": "주식회사 알에프코어",
+      "employer_type": "일반 구인",
+      "region": "경기 성남시 · 재택 가능",
+      "work_mode": "remote",
+      "employment_type": "공고 원문 확인",
+      "wage": "공고 원문 확인",
+      "deadline": "2027-03-09",
+      "posted": "2026-12-10",
+      "role_family": "admin_office",
+      "role_label": "사무 보조(중증)",
+      "vision_task": "text",
+      "tasks": [
+        "문서 작성·정리·입력 등 사무 보조 업무를 한다",
+        "재택으로 근무하며 주간 보고를 한다"
+      ],
+      "demands": {
+        "physical": 1,
+        "mobility": 1,
+        "vision": 3,
+        "hearing": 2,
+        "speech": 1,
+        "cognitive": 2
+      },
+      "tools": [
+        "재택 PC",
+        "문서 작성 프로그램"
+      ],
+      "supports": [
+        "physical",
+        "visual",
+        "hearing",
+        "speech",
+        "chronic",
+        "cognitive"
+      ],
+      "accommodation_readiness": 3,
+      "accommodation_notes": "제목에 '중증장애'를 명시한 재택 사무보조로, 중증 구직자가 우선 검토할 만하다.",
+      "branch": "한국장애인고용공단 경기동부지사",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-218199/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=218199",
+      "source_note": "ilnaru.com 상세 페이지에서 제목·회사·근무형태·마감·등록일을 2026-12-13에 확인함."
+    },
+    {
+      "id": "kead-c78dfa04e48af38f",
+      "title": "사무 보조원(일반사업체)",
+      "employer": "(주) 맨파워코리아",
+      "employer_type": "일반 구인",
+      "region": "서울 강남구",
+      "work_mode": "onsite",
+      "employment_type": "상용직",
+      "wage": "시급 10,320원",
+      "deadline": "2026-12-14",
+      "posted": "2026-11-26",
+      "role_family": "admin_office",
+      "role_label": "사무 보조",
+      "vision_task": "text",
+      "tasks": [
+        "서류 정리·입력 등 사무 보조 업무를 한다",
+        "사무실에서 상용직으로 근무한다"
+      ],
+      "demands": {
+        "physical": 2,
+        "mobility": 2,
+        "vision": 3,
+        "hearing": 2,
+        "speech": 2,
+        "cognitive": 2
+      },
+      "tools": [
+        "PC",
+        "문서 작성 프로그램"
+      ],
+      "supports": [
+        "hearing",
+        "speech",
+        "chronic",
+        "physical"
+      ],
+      "accommodation_readiness": 3,
+      "accommodation_notes": "서울 강남구 테헤란로 사무실 출근형 상용직이다. 지원은 공단 고용알선으로 진행된다.",
+      "branch": "한국장애인고용공단 전북지사",
+      "listing_url": "https://ilnaru.com/jobs/p/kead-c78dfa04e48af38f/",
+      "original_url": null,
+      "source_note": "ilnaru.com 상세 페이지에서 회사·주소·시급·고용형태·마감을 2026-12-13에 확인함. 원문 주소가 없는 공단 실시간 구인 데이터다."
+    },
+    {
+      "id": "kb-218127",
+      "title": "국립한글박물관_연구교육과 교육원 1명 채용",
+      "employer": "국립한글박물관",
+      "employer_type": "공사·공기업",
+      "region": "서울 용산구",
+      "work_mode": "onsite",
+      "employment_type": "공고 원문 확인",
+      "wage": "공고 원문 확인",
+      "deadline": "2026-12-14",
+      "posted": "2026-12-08",
+      "role_family": "education",
+      "role_label": "교육 운영",
+      "vision_task": "mixed",
+      "tasks": [
+        "박물관 교육 프로그램 운영을 지원한다",
+        "참가자 접수·안내와 자료 준비를 맡는다"
+      ],
+      "demands": {
+        "physical": 2,
+        "mobility": 2,
+        "vision": 3,
+        "hearing": 3,
+        "speech": 3,
+        "cognitive": 3
+      },
+      "tools": [
+        "PC",
+        "문서 작성 프로그램",
+        "교육 자료"
+      ],
+      "supports": [
+        "physical",
+        "chronic",
+        "speech"
+      ],
+      "accommodation_readiness": 4,
+      "accommodation_notes": "대면 교육 운영 지원이라 말하기·듣기 비중이 있다. 공사·공기업 장애인 전형이다.",
+      "branch": "한국장애인고용공단 서울지역본부",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-218127/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=218127",
+      "source_note": "ilnaru.com 상세 페이지에서 제목·근무지·마감·등록일을 2026-12-13에 확인함."
+    },
+    {
+      "id": "kead-b9650aa04a77779e",
+      "title": "총무 및 일반 사무원",
+      "employer": "한국교통연구원",
+      "employer_type": "일반 구인",
+      "region": "세종",
+      "work_mode": "onsite",
+      "employment_type": "계약직",
+      "wage": "일급 122,000원",
+      "deadline": "2026-12-15",
+      "posted": "2026-12-11",
+      "role_family": "admin_office",
+      "role_label": "총무·사무",
+      "vision_task": "text",
+      "tasks": [
+        "총무·사무 업무를 처리한다",
+        "문서 작성과 비품·일정 관리를 맡는다"
+      ],
+      "demands": {
+        "physical": 2,
+        "mobility": 2,
+        "vision": 3,
+        "hearing": 2,
+        "speech": 2,
+        "cognitive": 2
+      },
+      "tools": [
+        "PC",
+        "문서 작성 프로그램"
+      ],
+      "supports": [
+        "hearing",
+        "speech",
+        "chronic",
+        "physical"
+      ],
+      "accommodation_readiness": 3,
+      "accommodation_notes": "세종국책연구단지 출근형 계약직이다. 임금은 일급 122,000원으로 표기돼 있다.",
+      "branch": "한국장애인고용공단 대전지역본부",
+      "listing_url": "https://ilnaru.com/jobs/p/kead-b9650aa04a77779e/",
+      "original_url": null,
+      "source_note": "ilnaru.com 상세 페이지에서 회사·주소·일급·고용형태·마감을 2026-12-13에 확인함."
+    },
+    {
+      "id": "kead-1b81e54717ae915f",
+      "title": "전자의료기기 개발 기술자 및 연구원",
+      "employer": "(주)와이브레인",
+      "employer_type": "일반 구인",
+      "region": "경기 성남시",
+      "work_mode": "onsite",
+      "employment_type": "상용직",
+      "wage": "월급 2,160,000원",
+      "deadline": "2026-12-15",
+      "posted": "2026-11-26",
+      "role_family": "it_development",
+      "role_label": "전자의료기기 개발",
+      "vision_task": "mixed",
+      "tasks": [
+        "의료기기 하드웨어·펌웨어 개발과 시험을 한다",
+        "시험 결과를 문서로 정리한다"
+      ],
+      "demands": {
+        "physical": 1,
+        "mobility": 1,
+        "vision": 4,
+        "hearing": 2,
+        "speech": 2,
+        "cognitive": 4
+      },
+      "tools": [
+        "개발 장비",
+        "PC",
+        "측정 장비"
+      ],
+      "supports": [
+        "physical",
+        "hearing",
+        "speech",
+        "chronic"
+      ],
+      "accommodation_readiness": 3,
+      "accommodation_notes": "경기 성남시 출근형 상용직 개발직이다. 요구 경력·학력은 무관으로 표기돼 있다.",
+      "branch": "한국장애인고용공단 경기동부지사",
+      "listing_url": "https://ilnaru.com/jobs/p/kead-1b81e54717ae915f/",
+      "original_url": null,
+      "source_note": "ilnaru.com 상세 페이지에서 회사·주소·월급·고용형태·마감을 2026-12-13에 확인함."
+    },
+    {
+      "id": "kb-218152",
+      "title": "고대안암병원 간호부 중앙공급실 1명 모집(~12.15.)",
+      "employer": "고려대학교안암병원",
+      "employer_type": "대기업",
+      "region": "서울 성북구",
+      "work_mode": "onsite",
+      "employment_type": "공고 원문 확인",
+      "wage": "공고 원문 확인",
+      "deadline": "2026-12-15",
+      "posted": "2026-12-09",
+      "role_family": "hospital_support",
+      "role_label": "병원 중앙공급실 지원",
+      "vision_task": "mixed",
+      "tasks": [
+        "멸균 물품을 정리·배송하고 재고를 확인한다",
+        "병동 요청에 맞춰 물품을 전달한다"
+      ],
+      "demands": {
+        "physical": 3,
+        "mobility": 3,
+        "vision": 3,
+        "hearing": 2,
+        "speech": 2,
+        "cognitive": 2
+      },
+      "tools": [
+        "카트",
+        "물품 관리 시스템"
+      ],
+      "supports": [
+        "hearing",
+        "speech",
+        "chronic"
+      ],
+      "accommodation_readiness": 3,
+      "accommodation_notes": "병원 내 이동과 물품 운반이 포함된다. 서는 업무 비중은 부서 협의가 필요하다.",
+      "branch": "한국장애인고용공단 서울북부지사",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-218152/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=218152",
+      "source_note": "ilnaru.com 상세 페이지에서 제목·근무지·마감·등록일을 2026-12-13에 확인함."
+    },
+    {
+      "id": "kb-218069",
+      "title": "(광양) 포스코휴먼스 장애인 체험형 인턴(사무부문) 모집",
+      "employer": "포스코휴먼스",
+      "employer_type": "대기업",
+      "region": "전남 광양시",
+      "work_mode": "onsite",
+      "employment_type": "체험형 인턴",
+      "wage": "공고 원문 확인",
+      "deadline": "2026-12-14",
+      "posted": "2026-12-04",
+      "role_family": "admin_office",
+      "role_label": "사무 지원(인턴)",
+      "vision_task": "text",
+      "tasks": [
+        "사무 부문 인턴 업무를 수행한다",
+        "문서 정리와 데이터 입력을 맡는다"
+      ],
+      "demands": {
+        "physical": 1,
+        "mobility": 2,
+        "vision": 3,
+        "hearing": 2,
+        "speech": 2,
+        "cognitive": 2
+      },
+      "tools": [
+        "PC",
+        "문서 작성 프로그램"
+      ],
+      "supports": [
+        "physical",
+        "hearing",
+        "speech",
+        "chronic"
+      ],
+      "accommodation_readiness": 4,
+      "accommodation_notes": "장애인 고용에 특화된 대기업 자회사의 체험형 인턴이다. 근무지는 전남 광양이다.",
+      "branch": "한국장애인고용공단 전남지사",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-218069/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=218069",
+      "source_note": "ilnaru.com 상세 페이지에서 제목·근무지·마감·등록일을 2026-12-13에 확인함."
+    },
+    {
+      "id": "kb-218055",
+      "title": "행복마루 바리스타 4시간 오전/오후 6명 모집 (12.14.)",
+      "employer": "행복마루",
+      "employer_type": "대기업",
+      "region": "서울 마포구",
+      "work_mode": "onsite",
+      "employment_type": "단시간(4시간)",
+      "wage": "공고 원문 확인",
+      "deadline": "2026-12-14",
+      "posted": "2026-12-04",
+      "role_family": "food_service",
+      "role_label": "바리스타",
+      "vision_task": "mixed",
+      "tasks": [
+        "음료를 제조하고 매장을 정리한다",
+        "주문을 받고 고객을 응대한다"
+      ],
+      "demands": {
+        "physical": 4,
+        "mobility": 4,
+        "vision": 3,
+        "hearing": 3,
+        "speech": 3,
+        "cognitive": 2
+      },
+      "tools": [
+        "커피 머신",
+        "POS"
+      ],
+      "supports": [
+        "hearing",
+        "speech",
+        "cognitive"
+      ],
+      "accommodation_readiness": 5,
+      "accommodation_notes": "장애인 고용을 목적으로 운영되는 매장형 직무로 4시간 단시간 근무다.",
+      "branch": "한국장애인고용공단 서울지역본부",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-218055/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=218055",
+      "source_note": "ilnaru.com 상세 페이지에서 제목·근무지·마감·등록일을 2026-12-13에 확인함."
+    },
+    {
+      "id": "kb-217889",
+      "title": "㈜SK쉴더스 중증장애인 환경관리직(미화·청소) 5명 채용(채용시 마감)",
+      "employer": "SK쉴더스",
+      "employer_type": "대기업",
+      "region": "경기 성남시",
+      "work_mode": "onsite",
+      "employment_type": "공고 원문 확인",
+      "wage": "공고 원문 확인",
+      "deadline": "2026-12-14",
+      "posted": "2026-11-27",
+      "role_family": "facility_cleaning",
+      "role_label": "환경관리(미화)",
+      "vision_task": "mixed",
+      "tasks": [
+        "건물 내부 청소와 쓰레기 분리수거를 한다",
+        "청소 도구와 비품을 관리한다"
+      ],
+      "demands": {
+        "physical": 5,
+        "mobility": 4,
+        "vision": 3,
+        "hearing": 2,
+        "speech": 1,
+        "cognitive": 1
+      },
+      "tools": [
+        "청소 도구",
+        "카트"
+      ],
+      "supports": [
+        "hearing",
+        "speech",
+        "cognitive"
+      ],
+      "accommodation_readiness": 4,
+      "accommodation_notes": "중증장애인 5명을 대상으로 한 미화 직무다. 신체 부담이 큰 편이다.",
+      "branch": "한국장애인고용공단 경기동부지사",
+      "listing_url": "https://ilnaru.com/jobs/p/kb-217889/",
+      "original_url": "https://www.kead.or.kr/bbs/jobinfo/bbsView.do?menuId=MENU2201&bbsCnId=217889",
+      "source_note": "ilnaru.com 상세 페이지에서 제목·근무지·마감·등록일을 2026-12-13에 확인함."
+    },
+    {
+      "id": "kead-465c09cb94e86363",
+      "title": "주방 보조원(일반 음식점)",
+      "employer": "주식회사제이알더블유",
+      "employer_type": "일반 구인",
+      "region": "서울 중구",
+      "work_mode": "onsite",
+      "employment_type": "계약직",
+      "wage": "시급 12,400원",
+      "deadline": "2026-12-15",
+      "posted": "2026-11-26",
+      "role_family": "food_service",
+      "role_label": "주방 보조",
+      "vision_task": "mixed",
+      "tasks": [
+        "재료 손질과 설거지 등 주방 보조 업무를 한다",
+        "조리 공간을 정리하고 위생을 유지한다"
+      ],
+      "demands": {
+        "physical": 5,
+        "mobility": 4,
+        "vision": 3,
+        "hearing": 2,
+        "speech": 2,
+        "cognitive": 1
+      },
+      "tools": [
+        "주방 기구"
+      ],
+      "supports": [
+        "hearing",
+        "speech",
+        "cognitive"
+      ],
+      "accommodation_readiness": 2,
+      "accommodation_notes": "서울 중구 일반 음식점의 출근형 계약직으로 서서 하는 업무 비중이 높다.",
+      "branch": "한국장애인고용공단 서울지역본부",
+      "listing_url": "https://ilnaru.com/jobs/p/kead-465c09cb94e86363/",
+      "original_url": null,
+      "source_note": "ilnaru.com 상세 페이지에서 회사·주소·시급·고용형태·마감을 2026-12-13에 확인함."
+    }
+  ]
+}
