@@ -6,4 +6,5 @@ preview/
 downloads/
 *.webm
 *.mp4
+!docs/assets/demo.mp4
 .rec/
