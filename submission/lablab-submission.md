@@ -85,7 +85,7 @@ Verified on 2026-12-13 13:00 KST:
 | /assets/mcp-spec.json | 200 · application/json |
 | /assets/ilnaru-sans.woff | 200 · font/woff |
 
-Functional check in the live page: the "재택 · 사무" chip ran `search_accessible_jobs` (3 results, Korean postings with D-day). and a "JobFit" click ran `evaluate_job_fit` (96/100, six dimensions, next step), with the JSON-RPC trace updating in both cases.
+Functional check in the live page: the "재택 · 사무" chip ran `search_accessible_jobs` (3 results, Korean postings with D-day), and a "JobFit" click ran `evaluate_job_fit` (96/100, six dimensions, next step), with the JSON-RPC trace updating in both cases.
 
 ## Character counts — as counted by lablab after filling (verified on the page)
 
