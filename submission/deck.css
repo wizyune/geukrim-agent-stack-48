@@ -1,0 +1,42 @@
+/* Shared print/screen styles for the cover and the submission deck. */
+@font-face {
+  font-family: "Ilnaru Sans";
+  src: url("../docs/assets/ilnaru-sans.woff") format("woff");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+}
+
+:root {
+  --bg: #05070e;
+  --panel: #0b1322;
+  --line: rgba(148, 163, 184, 0.22);
+  --text: #e9eefa;
+  --muted: #a7b3c8;
+  --dim: #7d8aa1;
+  --accent: #5eead4;
+  --accent-2: #a78bfa;
+  --warn: #fbbf24;
+  --font: "Ilnaru Sans", "Noto Sans CJK KR", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: ui-monospace, "SFMono-Regular", Menlo, "Noto Sans Mono CJK KR", "Noto Sans CJK KR", monospace;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: var(--font);
+  color: var(--text);
+  background:
+    radial-gradient(1100px 520px at 10% -14%, rgba(94, 234, 212, 0.16), transparent 62%),
+    radial-gradient(900px 520px at 100% 6%, rgba(167, 139, 250, 0.14), transparent 60%),
+    var(--bg);
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+.label { font-family: var(--mono); font-size: 11px; letter-spacing: 2.2px; color: var(--accent); text-transform: uppercase; margin: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { border: 1px solid var(--line); border-radius: 999px; padding: 7px 13px; font-size: 12px; color: var(--muted); font-family: var(--mono); }
+.chip b { color: var(--text); font-weight: 600; }
+.foot { font-family: var(--mono); font-size: 10.5px; color: var(--dim); margin: 0; }
+.foot b { color: var(--accent); font-weight: 600; }

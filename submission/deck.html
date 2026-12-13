@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ilnaru Voice &amp; JobFit — submission deck</title>
+<link rel="stylesheet" href="deck.css">
+<style>
+  @page { size: 1120px 630px; margin: 0; }
+  body { background: #05070e; }
+  .page {
+    position: relative; width: 1120px; height: 630px; padding: 46px 54px 40px;
+    page-break-after: always; break-after: page; overflow: hidden;
+    background:
+      radial-gradient(900px 420px at 8% -16%, rgba(94, 234, 212, 0.14), transparent 62%),
+      radial-gradient(760px 420px at 100% 4%, rgba(167, 139, 250, 0.12), transparent 60%),
+      #05070e;
+  }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+  .page h2 { font-size: 30px; letter-spacing: -0.6px; margin: 10px 0 0; line-height: 1.12; }
+  .page h2 em { font-style: normal; color: var(--accent); }
+  .lead { font-size: 14px; color: var(--muted); margin: 10px 0 0; line-height: 1.5; max-width: 870px; }
+  .num { position: absolute; right: 54px; top: 44px; font-family: var(--mono); font-size: 11px; color: var(--dim); }
+
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 22px; }
+  .card { border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; background: rgba(12, 19, 34, 0.7); }
+  .card h3 { font-size: 13px; margin: 0 0 8px; color: var(--text); }
+  .card p, .card li { font-size: 12px; color: var(--muted); line-height: 1.55; margin: 0; }
+  .card ul { margin: 0; padding-left: 16px; }
+  .card li { margin-bottom: 4px; }
+
+  table { width: 100%; border-collapse: collapse; margin-top: 16px; font-size: 12px; }
+  th, td { text-align: left; padding: 8px 10px; border-top: 1px solid var(--line); vertical-align: top; }
+  th { font-family: var(--mono); font-size: 10px; letter-spacing: 1px; text-transform: uppercase; color: var(--dim); font-weight: 500; }
+  td code { font-family: var(--mono); font-size: 11px; color: var(--accent); }
+
+  .shot-frame { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin-top: 16px; box-shadow: 0 24px 60px -30px #000; }
+  .shot-frame img { display: block; width: 100%; }
+
+  .dims { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; margin-top: 14px; }
+  .dim { display: grid; grid-template-columns: 128px 1fr 30px; gap: 8px; align-items: center; font-size: 11px; color: var(--muted); }
+  .track { display: block; height: 7px; background: rgba(148, 163, 184, 0.20); border-radius: 99px; overflow: hidden; }
+  .fill { display: block; height: 100%; background: linear-gradient(90deg, var(--accent-2), var(--accent)); border-radius: 99px; }
+  .fill.low { background: var(--warn); }
+  .val { font-family: var(--mono); font-size: 10.5px; color: var(--text); text-align: right; }
+
+  .kpis { display: flex; gap: 26px; margin-top: 20px; }
+  .kpi b { display: block; font-family: var(--mono); font-size: 24px; color: var(--accent); line-height: 1.1; }
+  .kpi span { font-size: 11px; color: var(--dim); }
+
+  .callout { margin-top: 16px; border-left: 3px solid var(--warn); background: rgba(251, 191, 36, 0.08); border-radius: 0 10px 10px 0; padding: 10px 14px; font-size: 12px; color: var(--muted); }
+  .callout b { color: var(--warn); }
+  .links { font-family: var(--mono); font-size: 11.5px; color: var(--muted); line-height: 1.9; margin-top: 14px; }
+  .links b { color: var(--accent); }
+  .flow { display: grid; grid-template-columns: 1fr 44px 1fr 44px 1fr; align-items: center; margin-top: 18px; gap: 6px; }
+  .flow .box { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; background: rgba(12,19,34,.7); }
+  .flow .box h3 { font-size: 12.5px; margin: 0 0 4px; }
+  .flow .box p { font-size: 11px; color: var(--muted); margin: 0; line-height: 1.5; }
+  .flow .arrow { text-align: center; font-family: var(--mono); font-size: 16px; color: var(--dim); }
+</style>
+</head>
+<body>
+
+<section class="page">
+  <p class="label">AGENT STACK 48 · Tools &amp; Toolkits for AI Agents · Human+Tech Week</p>
+  <h2>Korean disability job boards answer everything<br>except the question that decides the job.</h2>
+  <p class="lead">How much of the work is on a screen. Whether the commute is possible. What adjustment the role needs. Which programme pays for it. Ilnaru Voice &amp; JobFit turns those into one conversation, in Korean or English, by voice or keyboard.</p>
+  <div class="two">
+    <div class="card">
+      <h3>The problem is structural, not motivational</h3>
+      <ul>
+        <li>Postings are sight-first: carousels, image-only PDFs, “D-3” badges.</li>
+        <li>Accessibility is claimed as “remote”, with no check of the work itself.</li>
+        <li>Accommodation funding exists (KEAD, NIA) but is invisible to applicants.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>What we shipped in 48 hours</h3>
+      <ul>
+        <li>A Python MCP server (stdio, JSON-RPC 2.0, zero dependencies).</li>
+        <li>Five typed tools over 22 real KEAD/ilnaru.com postings.</li>
+        <li>A deterministic, explainable JobFit model with hard blockers.</li>
+        <li>An accessible static demo that runs the same tools in the page.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="kpis">
+    <div class="kpi"><b>5</b><span>MCP tools</span></div>
+    <div class="kpi"><b>22</b><span>real postings</span></div>
+    <div class="kpi"><b>66</b><span>tests green</span></div>
+    <div class="kpi"><b>0</b><span>cloud calls</span></div>
+  </div>
+  <span class="num">01 / 04</span>
+</section>
+
+<section class="page">
+  <p class="label">What the agent does</p>
+  <h2>The tools are <em>typed, narrow and honest</em> — a host can chain them</h2>
+  <div class="flow">
+    <div class="box"><h3>Voice or keyboard</h3><p>One sentence, Korean or English. Web Speech API with typed fallback.</p></div>
+    <div class="arrow">→</div>
+    <div class="box"><h3>Agent</h3><p>Picks a tool, fills typed arguments, reads structured results.</p></div>
+    <div class="arrow">→</div>
+    <div class="box"><h3>MCP server</h3><p>JSON-RPC 2.0 over stdio (or in-page). Same manifest both ways.</p></div>
+  </div>
+  <table>
+    <tr><th>Tool</th><th>Input</th><th>Output</th></tr>
+    <tr><td><code>search_accessible_jobs</code></td><td>disability type, work mode, keyword, region, closing window</td><td>postings ranked by an accessibility index, with days left and the original link</td></tr>
+    <tr><td><code>evaluate_job_fit</code></td><td>job id + profile (disability, severity, assistive tech, commute, roles)</td><td>0–100 score, six explained dimensions, blockers, accommodations, next action, assumptions</td></tr>
+    <tr><td><code>get_accommodation_guide</code></td><td>disability type, optional role or job id</td><td>devices, workplace practices, onboarding checklist, Korean funding routes</td></tr>
+    <tr><td><code>format_voice_briefing</code></td><td>job ids or a fit result, language, time budget</td><td>screen-reader-safe text, segments, speech settings, estimated seconds</td></tr>
+    <tr><td><code>get_job_detail</code></td><td>job id</td><td>full record with source links and branch</td></tr>
+  </table>
+  <p class="lead" style="margin-top:14px">Resources: <code style="font-family:var(--mono);color:var(--accent)">ilnaru://catalog</code> and <code style="font-family:var(--mono);color:var(--accent)">ilnaru://jobs/{id}</code>. Every tool is read-only and returns its source, so an agent never presents a claim as a measurement.</p>
+  <span class="num">02 / 04</span>
+</section>
+
+<section class="page">
+  <p class="label">The JobFit model</p>
+  <h2>A screen reader earns <em>nothing</em> on image work</h2>
+  <p class="lead">Assistive technology is scaled by task modality. A screen reader turns text into speech, so it removes vision demand from a research role — and removes nothing from image-labelling, where the job is to look at pictures. The same posting, the same applicant:</p>
+  <div class="two" style="grid-template-columns: 1fr 1.15fr; margin-top:14px">
+    <div class="card">
+      <h3>Research role · text-based</h3>
+      <div class="dims" style="grid-template-columns:1fr">
+        <div class="dim"><span>Sensory fit</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="val">100</span></div>
+        <div class="dim"><span>Physical fit</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="val">100</span></div>
+        <div class="dim"><span>Work mode</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="val">100</span></div>
+        <div class="dim"><span>Role fit</span><span class="track"><span class="fill" style="width:93%"></span></span><span class="val">93</span></div>
+        <div class="dim"><span>Accommodation</span><span class="track"><span class="fill" style="width:80%"></span></span><span class="val">80</span></div>
+        <div class="dim"><span>Cognitive load</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="val">100</span></div>
+      </div>
+      <p style="margin-top:10px"><b style="color:var(--accent)">96 / 100 · Strong match</b> · no blockers</p>
+    </div>
+    <div class="card">
+      <h3>Image-labelling role · same applicant</h3>
+      <div class="dims" style="grid-template-columns:1fr">
+        <div class="dim"><span>Sensory fit</span><span class="track"><span class="fill low" style="width:16%"></span></span><span class="val">16</span></div>
+        <div class="dim"><span>Physical fit</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="val">100</span></div>
+        <div class="dim"><span>Work mode</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="val">100</span></div>
+        <div class="dim"><span>Role fit</span><span class="track"><span class="fill" style="width:69%"></span></span><span class="val">69</span></div>
+        <div class="dim"><span>Accommodation</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="val">100</span></div>
+        <div class="dim"><span>Cognitive load</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="val">100</span></div>
+      </div>
+      <p style="margin-top:10px"><b style="color:var(--warn)">74 / 100 · review before applying</b> · 1 blocker</p>
+    </div>
+  </div>
+  <div class="callout"><b>Blocker:</b> “Sight-dependent tasks exceed available vision support.” The score is not lowered silently — the verdict flips to <b>review_before_applying</b>, and the response lists the accommodations that would close the gap.</div>
+  <span class="num">03 / 04</span>
+</section>
+
+<section class="page">
+  <p class="label">Evidence, and what is next</p>
+  <h2>Proof over promises: <em>66 tests</em>, parity, and a demo that is accessible itself</h2>
+  <div class="two">
+    <div class="card">
+      <h3>Verified in the repository</h3>
+      <ul>
+        <li>Protocol: handshake, tools/list, tools/call, resources, error codes, malformed input, real stdio subprocess.</li>
+        <li>Tools: filters, ranking, modality-aware scoring, blockers per disability, briefing budget.</li>
+        <li>Data: 1–5 ratings, ISO dates, source links, no PII (phone/email/resident number test).</li>
+        <li>Python ↔ browser: 15 tool calls byte-for-byte identical.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Accessible by construction</h3>
+      <ul>
+        <li>AAA high-contrast theme, large text, keyboard-only path with shortcuts.</li>
+        <li>Landmarks, <code style="font-family:var(--mono);color:var(--accent)">aria-live</code> conversation log, labelled controls.</li>
+        <li>Speech in both directions with a visible transcript and a typed fallback.</li>
+        <li>Honours reduced motion, prefers-contrast and forced colours.</li>
+      </ul>
+    </div>
+  </div>
+  <p class="lead" style="margin-top:14px">Next: a live KEAD/ilnaru adapter behind the same tool signatures, an LLM planner on top of the deterministic tool layer, and review of the demand ratings with disability employment specialists and applicants themselves.</p>
+  <div class="links">
+    <div><b>Demo</b> wizyune.github.io/geukrim-agent-stack-48</div>
+    <div><b>Source</b> github.com/wizyune/geukrim-agent-stack-48</div>
+    <div><b>Run</b> python3 -m mcp_server</div>
+  </div>
+  <p class="foot" style="margin-top:16px">Geukrim AI · Ilnaru Voice &amp; JobFit · AGENT STACK 48 · Made by Pickle (피클)</p>
+  <span class="num">04 / 04</span>
+</section>
+
+</body>
+</html>
