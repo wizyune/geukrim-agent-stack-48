@@ -68,16 +68,24 @@ Workspace copies of the video: `/workspace/downloads/agent_stack_48_demo.mp4`.
 After the three uploads, step 2's Next unlocks step 3 (not yet inspected; likely links and team confirmation). Expect a repository URL and a live demo URL there — have both ready:
 
 - GitHub repository: https://github.com/wizyune/geukrim-agent-stack-48
-- Live demo: https://wizyune.github.io/geukrim-agent-stack-48/ *(404 until Pages is enabled — see below)*
+- Live demo: https://wizyune.github.io/geukrim-agent-stack-48/ — **verified live 2026-12-13 13:00 KST** (HTTP 200, MCP session ready, 5 tools, 22 postings, search and JobFit executed in the browser)
 
-## Blocking item (user action, 30 seconds)
+## Deployment (resolved)
 
-The connected GitHub account cannot enable Pages (API returns 403 "Resource not accessible by integration"; workflow pushes are refused for the same reason). To publish the demo URL:
+GitHub Pages is enabled by the account owner (branch `main`, folder `/docs`). Previously the connected GitHub app could not enable it (API 403 "Resource not accessible by integration", workflow pushes refused).
 
-1. https://github.com/wizyune/geukrim-agent-stack-48/settings/pages
-2. Source: **Deploy from a branch** → Branch **main**, folder **/docs** → **Save**
+Verified on 2026-12-13 13:00 KST:
 
-Until then the submission should not be sent: the judges' required public demo URL would 404.
+| URL | Status |
+| --- | --- |
+| https://wizyune.github.io/geukrim-agent-stack-48/ | 200 · boots the in-page MCP runtime, "MCP 2025-06-18 ready · 5 tools · 22 postings" |
+| /assets/demo.mp4 | 200 · video/mp4 · 2.5 MB |
+| /assets/cover.png | 200 · image/png |
+| /assets/ilnaru-jobfit-deck.pdf | 200 · application/pdf |
+| /assets/mcp-spec.json | 200 · application/json |
+| /assets/ilnaru-sans.woff | 200 · font/woff |
+
+Functional check in the live page: the "재택 · 사무" chip ran `search_accessible_jobs` (3 results, Korean postings with D-day). and a "JobFit" click ran `evaluate_job_fit` (96/100, six dimensions, next step), with the JSON-RPC trace updating in both cases.
 
 ## Character counts — as counted by lablab after filling (verified on the page)
 
